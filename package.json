@@ -1,0 +1,31 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "clara, joao v e emanuel",
+  "license": "ISC",
+  "description": "projeto final",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaovieira12/back-end-projeto-final.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joaovieira12/back-end-projeto-final/issues"
+  },
+  "homepage": "https://github.com/joaovieira12/back-end-projeto-final#readme"
+}
